@@ -1,56 +1,80 @@
-# SteriPath Biohazard Cleanup — Laravel 13 + Filament 3 Website, ERP & AI
+# Clearhaven Bio Response
 
-Production-ready SME platform for a Dallas–Fort Worth **biohazard cleanup** company: public marketing site, Filament admin ERP, knowledge base, and AI assistants for chat, content, automation ideas, and troubleshooting.
+Full-stack business platform for a biohazard cleanup company — public website, Filament admin ERP, knowledge base, and AI assistants in one Laravel app.
 
 ## Features
-- 🏠 Premium public site (hero, services, about, dashboard preview, contact)
-- 🧪 Service detail pages for trauma, bloodborne pathogens, infectious disinfection, hoarding biohazards, vehicles & medical waste
-- 📰 Blog / knowledge content with seeded posts
-- 📬 Contact form that stores leads in the database
-- 💬 Floating WhatsApp button + public AI chatbot widget
-- 🗂️ Filament ERP at `/admin` (customers, jobs, inventory, invoices, payments, appointments)
-- 👥 Roles: Admin, Manager, Staff
-- 📊 Reports dashboard with stats + charts
-- ⚙️ Settings page for company phone, WhatsApp, tax rate, and more
-- 🤖 Admin AI Studio (blog/descriptions, automation suggestions, troubleshooting)
-- 📚 Knowledge base: common issues, guides, admin manual, troubleshooting
-- 🌱 Realistic demo seeders for a full walkthrough
 
-## Tech Stack
-- Laravel 13
-- Filament 3
-- Livewire + Alpine.js
-- Tailwind-friendly public CSS (custom SteriPath theme)
-- MySQL or SQLite
-- Spatie Laravel Permission
-- OpenAI API with Gemini fallback keys (demo FAQ mode when keys are empty)
+### Public website
+- Marketing home with hero, services, about, and contact
+- Dedicated service pages for the biohazard cleanup offer set
+- Blog / journal with seeded posts
+- Knowledge base (common issues, guides, admin notes, troubleshooting)
+- Contact form that saves leads to the database
+- Floating WhatsApp button
+- Public AI chatbot (FAQ-trained; live API when keys are set)
 
-## Installation
+### Admin ERP (`/admin`)
+- Customers / clients
+- Jobs / projects / orders
+- Inventory & products
+- Invoices & payments
+- Appointments / scheduling
+- Roles: Admin, Manager, Staff (Spatie Permission)
+- Reports dashboard with stats and charts
+- Company settings
+- AI Studio: content drafts, automation ideas, troubleshooting help
+- Seeded demo data for a complete walkthrough
+
+### AI
+- Public chatbot widget
+- Admin content generator
+- Automation suggestions panel
+- Troubleshooting assistant
+- OpenAI or Gemini via HTTP — FAQ demo mode when keys are empty
+
+## Technology
+
+| Layer | Stack |
+|-------|--------|
+| Backend | Laravel 13, PHP 8.3+ |
+| Admin | Filament 3 |
+| UI | Livewire, Alpine.js, Tailwind CSS |
+| Auth / roles | Spatie Laravel Permission |
+| Database | MySQL or SQLite (local demo) |
+| AI | OpenAI / Gemini REST (`App\Services\AiService`) |
+| Tooling | Composer, Vite, Artisan |
+
+## Getting started
+
 ```bash
 git clone https://github.com/imranbru99/biohazard-cleanup.git
 cd biohazard-cleanup
 composer install
-copy .env.example .env   # Windows
+cp .env.example .env
 php artisan key:generate
-# Ensure database/database.sqlite exists for SQLite demo
+# SQLite demo: create database/database.sqlite if needed
 php artisan migrate --seed
 php artisan serve
 ```
 
-Admin ERP: `http://localhost:8000/admin`  
-Public site: `http://localhost:8000`
+| Surface | URL |
+|---------|-----|
+| Public site | http://localhost:8000 |
+| Admin | http://localhost:8000/admin |
 
-### Admin login
-- Email: `admin@example.com`
-- Password: `password`
+**Demo login:** `admin@example.com` / `password`
 
-Optional AI keys in `.env`:
+Optional in `.env`:
+
 ```
 OPENAI_API_KEY=
+OPENAI_MODEL=gpt-4o-mini
 GEMINI_API_KEY=
+GEMINI_MODEL=gemini-1.5-flash
 ```
 
-## Screenshots / Visual Dashboard
+## Screenshots
+
 ![Professional disinfection supplies](https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1400&q=80)
 
 ![Cleanup team at work](https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1400&q=80)
@@ -59,13 +83,9 @@ GEMINI_API_KEY=
 
 ![Sanitizer and infection control](https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=1400&q=80)
 
-## Live Demo
-Placeholder — deploy to your preferred host (Forge, Vapor, shared PHP) and update this section with the public URL.
+## Live demo
 
-## SEO-optimized repo description
-```
-SteriPath Biohazard Cleanup — Laravel 13 + Filament 3 website, ERP & AI for Dallas–Fort Worth trauma and bloodborne pathogen remediation (invoices, chatbot, knowledge base).
-```
+Deploy to Forge, Vapor, or any PHP 8.3+ host, then replace this section with your public URL.
 
 ---
 
@@ -84,3 +104,4 @@ Delivery Mode: Async-ready, Slack, Discord, Jira, GitHub, and production-first a
 | 📧 Direct Email | me@imrandev.bd | Send Email ↗ |
 | 🐦 X (Twitter) | @imrandev_bd | Follow ↗ |
 | 📺 YouTube Tech | @ImranDevBD | Subscribe ↗ |
+
