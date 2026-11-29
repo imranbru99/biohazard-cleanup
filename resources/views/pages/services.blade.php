@@ -1,13 +1,13 @@
 @extends('layouts.app')
 
 @section('title', 'Biohazard Services')
-@section('meta_description', 'Trauma scene cleanup, bloodborne pathogen remediation, infectious disinfection, hoarding biohazards, vehicle cleanup, and medical waste packaging by SteriPath.')
+@section('meta_description', 'Trauma scene cleanup, bloodborne pathogen remediation, infectious disinfection, hoarding biohazards, vehicle cleanup, and medical waste packaging by Clearhaven.')
 
 @section('content')
 <section class="section">
     <div class="wrap">
         <h2>All services</h2>
-        <p class="lede">SteriPath remediates trauma scenes, bloodborne pathogens, infectious contamination, and related biohazards across Dallas–Fort Worth.</p>
+        <p class="lede">Clearhaven remediates trauma scenes, bloodborne pathogens, infectious contamination, and related biohazards across Central Ohio.</p>
         <div class="grid-3">
             @foreach([
                 ['trauma-scene-cleanup','Trauma Scene Cleanup','https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80'],

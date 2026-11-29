@@ -26,7 +26,7 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
-            ->brandName('SteriPath Biohazard')
+            ->brandName('Clearhaven Bio Response')
             ->colors([
                 'primary' => Color::hex('#0d9488'),
                 'gray' => Color::Slate,

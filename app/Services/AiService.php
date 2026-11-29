@@ -12,11 +12,11 @@ class AiService
     protected array $faq = [
         [
             'q' => 'how long cleanup time duration trauma scene',
-            'a' => 'Most residential trauma cleanups finish in 4–12 hours depending on square footage, porous materials, and odor control. Larger multi-room or commercial scenes may span 1–2 days. SteriPath gives a scope window after the initial walkthrough.',
+            'a' => 'Most residential trauma cleanups finish in 4–12 hours depending on square footage, porous materials, and odor control. Larger multi-room or commercial scenes may span 1–2 days. Clearhaven gives a scope window after the initial walkthrough.',
         ],
         [
             'q' => 'cost price estimate quote insurance',
-            'a' => 'Dallas–Fort Worth residential biohazard jobs often range from roughly $1,200–$6,500 depending on contamination extent, materials removed, and waste disposal. Many homeowners policies cover trauma cleanup — we document scopes for insurers. Call (214) 555-0188 for emergency intake.',
+            'a' => 'Central Ohio residential biohazard jobs often range from roughly $1,200–$6,500 depending on contamination extent, materials removed, and waste disposal. Many homeowners policies cover trauma cleanup — we document scopes for insurers. Call (614) 555-0188 for emergency intake.',
         ],
         [
             'q' => 'bloodborne pathogen blood opim disinfection atp',
@@ -24,23 +24,23 @@ class AiService
         ],
         [
             'q' => 'ppe containment osha safety family',
-            'a' => 'SteriPath techs arrive in full PPE, establish containment, and keep family members out of hot zones. We follow OSHA bloodborne pathogen expectations and discreet unmarked vehicle protocols when requested.',
+            'a' => 'Clearhaven techs arrive in full PPE, establish containment, and keep family members out of hot zones. We follow OSHA bloodborne pathogen expectations and discreet unmarked vehicle protocols when requested.',
         ],
         [
             'q' => 'hoarding vehicle sharps medical waste',
             'a' => 'We handle hoarding biohazards, vehicle interiors, and sharps packaging with licensed medical waste partners. Regulated waste is manifested — never tossed in household trash.',
         ],
         [
-            'q' => 'dallas fort worth dfw plano arlington frisco service area',
-            'a' => 'We serve Dallas, Fort Worth, Plano, Arlington, Frisco, and greater DFW. Emergency dispatch is available 24/7 for trauma and infectious events.',
+            'q' => 'columbus dublin westerville gahanna central ohio service area',
+            'a' => 'We serve Columbus, Dublin, Westerville, Gahanna, and greater Central Ohio. Emergency dispatch is available 24/7 for trauma and infectious events.',
         ],
         [
             'q' => 'schedule appointment emergency dispatch contact',
-            'a' => 'Call or text (214) 555-0188, use the contact form, or WhatsApp us. For active trauma or unattended death scenes we prioritize same-day dispatch when crews are available.',
+            'a' => 'Call or text (614) 555-0188, use the contact form, or WhatsApp us. For active trauma or unattended death scenes we prioritize same-day dispatch when crews are available.',
         ],
         [
             'q' => 'odor smell death decomposition',
-            'a' => 'Odor usually means residual organic material in porous surfaces or HVAC pathways. SteriPath removes the source materials first, then applies enzymatic and oxidizing treatments — masking sprays alone do not solve biohazard odor.',
+            'a' => 'Odor usually means residual organic material in porous surfaces or HVAC pathways. Clearhaven removes the source materials first, then applies enzymatic and oxidizing treatments — masking sprays alone do not solve biohazard odor.',
         ],
     ];
 
@@ -120,7 +120,7 @@ class AiService
             return $best;
         }
 
-        return 'Thanks for reaching SteriPath Biohazard Cleanup. We provide trauma scene, bloodborne pathogen, and infectious disease cleanup across Dallas–Fort Worth. Ask about pricing, PPE protocols, dispatch, or call (214) 555-0188 for emergencies.';
+        return 'Thanks for reaching Clearhaven Bio Response. We provide trauma scene, bloodborne pathogen, and infectious disease cleanup across Central Ohio. Ask about pricing, PPE protocols, dispatch, or call (614) 555-0188 for emergencies.';
     }
 
     protected function callOpenAi(string $message, string $key): string
@@ -132,7 +132,7 @@ class AiService
                 'messages' => [
                     [
                         'role' => 'system',
-                        'content' => 'You are the SteriPath Biohazard Cleanup assistant for a Dallas, TX biohazard cleanup company. Be concise, compassionate, and practical. Focus on trauma cleanup, bloodborne pathogens, disinfection, and safe dispatch. Never invent illegal or unsafe claims.',
+                        'content' => 'You are the Clearhaven Bio Response assistant for a Columbus, OH biohazard cleanup company. Be concise, compassionate, and practical. Focus on trauma cleanup, bloodborne pathogens, disinfection, and safe dispatch. Never invent illegal or unsafe claims.',
                     ],
                     ['role' => 'user', 'content' => $message],
                 ],
@@ -152,7 +152,7 @@ class AiService
                 'contents' => [
                     [
                         'parts' => [
-                            ['text' => "You are SteriPath Biohazard Cleanup assistant (Dallas–Fort Worth biohazard cleanup). Answer briefly:\n{$message}"],
+                            ['text' => "You are Clearhaven Bio Response assistant (Central Ohio biohazard cleanup). Answer briefly:\n{$message}"],
                         ],
                     ],
                 ],

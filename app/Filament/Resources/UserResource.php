@@ -9,7 +9,6 @@ use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
-use Illuminate\Support\Facades\Hash;
 
 class UserResource extends Resource
 {
@@ -26,8 +25,11 @@ class UserResource extends Resource
             Forms\Components\Select::make('role')->options([
                 'admin' => 'Admin', 'manager' => 'Manager', 'staff' => 'Staff',
             ])->required()->default('staff'),
-            Forms\Components\TextInput::make('password')->password()->dehydrateStateUsing(fn ($state) => filled($state) ? Hash::make($state) : null)
-                ->dehydrated(fn ($state) => filled($state))->required(fn (string $operation) => $operation === 'create'),
+            Forms\Components\TextInput::make('password')
+                ->password()
+                ->dehydrated(fn ($state) => filled($state))
+                ->required(fn (string $operation) => $operation === 'create')
+                ->dehydrateStateUsing(fn ($state) => filled($state) ? $state : null),
         ])->columns(2);
     }
 

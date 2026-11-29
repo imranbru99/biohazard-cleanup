@@ -57,7 +57,7 @@ class SiteController extends Controller
 
         ContactMessage::query()->create($data);
 
-        return back()->with('success', 'Thanks! SteriPath will follow up as soon as possible — for emergencies call (214) 555-0188.');
+        return back()->with('success', 'Thanks! Clearhaven will follow up as soon as possible — for emergencies call (614) 555-0188.');
     }
 
     public function blog(): View
@@ -107,19 +107,19 @@ class SiteController extends Controller
             'trauma-scene-cleanup' => [
                 'title' => 'Trauma Scene Cleanup',
                 'summary' => 'Discreet unattended death and trauma remediation with full PPE containment.',
-                'body' => 'SteriPath isolates affected zones, removes contaminated materials, and applies EPA-registered disinfectants before odor control and reconstruction handoff. Families and property managers get discreet unmarked arrivals, documented chain-of-custody for regulated waste, and a space returned to safe occupancy standards.',
+                'body' => 'Clearhaven isolates affected zones, removes contaminated materials, and applies EPA-registered disinfectants before odor control and reconstruction handoff. Families and property managers get discreet unmarked arrivals, documented chain-of-custody for regulated waste, and a space returned to safe occupancy standards.',
                 'image' => 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80',
             ],
             'bloodborne-pathogen-remediation' => [
                 'title' => 'Bloodborne Pathogen Remediation',
                 'summary' => 'ATP-aware cleaning of blood and other potentially infectious materials.',
-                'body' => 'We treat hard surfaces, soft goods, and porous materials with chemistry matched to bloodborne pathogen risk. When needed, SteriPath uses ATP sampling to verify reduction before releasing the site. Porous items that cannot be disinfected are bagged, manifested, and disposed through licensed medical waste partners.',
+                'body' => 'We treat hard surfaces, soft goods, and porous materials with chemistry matched to bloodborne pathogen risk. When needed, Clearhaven uses ATP sampling to verify reduction before releasing the site. Porous items that cannot be disinfected are bagged, manifested, and disposed through licensed medical waste partners.',
                 'image' => 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1600&q=80',
             ],
             'infectious-disease-disinfection' => [
                 'title' => 'Infectious Disease Disinfection',
                 'summary' => 'Hospital-grade disinfection after confirmed or suspected contagious events.',
-                'body' => 'From flu outbreak suites to high-touch facility corridors, SteriPath stages electrostatic and wipe protocols with kill-claim compatible chemistry. We document dwell times, protect HVAC returns when required, and coordinate re-entry guidance for building managers.',
+                'body' => 'From flu outbreak suites to high-touch facility corridors, Clearhaven stages electrostatic and wipe protocols with kill-claim compatible chemistry. We document dwell times, protect HVAC returns when required, and coordinate re-entry guidance for building managers.',
                 'image' => 'https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=1600&q=80',
             ],
             'hoarding-biohazard-cleanup' => [
@@ -131,7 +131,7 @@ class SiteController extends Controller
             'vehicle-biohazard-cleanup' => [
                 'title' => 'Vehicle Biohazard Cleanup',
                 'summary' => 'Interior remediation for cars, vans, and fleet vehicles after trauma or infectious events.',
-                'body' => 'Vehicle cabins concentrate fluids into foam, carpet, and HVAC pathways. SteriPath extracts contaminated materials, treats hard plastics and soft trim, and odor-controls before returning vehicles to service or salvage.',
+                'body' => 'Vehicle cabins concentrate fluids into foam, carpet, and HVAC pathways. Clearhaven extracts contaminated materials, treats hard plastics and soft trim, and odor-controls before returning vehicles to service or salvage.',
                 'image' => 'https://images.unsplash.com/photo-1527515637462-cff97d7f3eba?auto=format&fit=crop&w=1600&q=80',
             ],
             'sharps-medical-waste' => [

@@ -1,19 +1,19 @@
 @extends('layouts.app')
 
-@section('title', 'Contact SteriPath')
-@section('meta_description', 'Contact SteriPath Biohazard Cleanup for emergency biohazard dispatch across Dallas–Fort Worth.')
+@section('title', 'Contact Clearhaven')
+@section('meta_description', 'Contact Clearhaven Bio Response for emergency biohazard dispatch across Central Ohio.')
 
 @section('content')
 <section class="section">
     <div class="wrap grid-2">
         <div>
             <h2>Dispatch & intake</h2>
-            <p class="lede">Tell us about the situation. We’ll confirm discreet arrival, PPE requirements, and a written remediation scope for Dallas–Fort Worth properties.</p>
+            <p class="lede">Tell us about the situation. We’ll confirm discreet arrival, PPE requirements, and a written remediation scope for Central Ohio properties.</p>
             <div class="panel">
-                <p><strong>Phone:</strong> (214) 555-0188</p>
-                <p><strong>Email:</strong> hello@steripathbio.com</p>
-                <p><strong>Service area:</strong> Columbus, Dublin, Westerville & Dallas–Fort Worth</p>
-                <p><strong>WhatsApp:</strong> <a href="https://wa.me/12145550188" target="_blank" rel="noopener">Chat now</a></p>
+                <p><strong>Phone:</strong> (614) 555-0188</p>
+                <p><strong>Email:</strong> hello@clearhavenbio.com</p>
+                <p><strong>Service area:</strong> Columbus, Dublin, Westerville, Gahanna & Central Ohio</p>
+                <p><strong>WhatsApp:</strong> <a href="https://wa.me/16145550188" target="_blank" rel="noopener">Chat now</a></p>
             </div>
         </div>
         <div>

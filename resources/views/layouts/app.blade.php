@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'SteriPath Biohazard Cleanup') — DFW Biohazard Remediation</title>
-    <meta name="description" content="@yield('meta_description', 'SteriPath Biohazard Cleanup provides trauma, unattended death, crime-scene, hoarding, vehicle, and commercial disinfection across Dallas–Fort Worth.')">
+    <title>@yield('title', 'Clearhaven Bio Response') — Central Ohio Biohazard Remediation</title>
+    <meta name="description" content="@yield('meta_description', 'Clearhaven Bio Response provides trauma, unattended death, crime-scene, hoarding, vehicle, and commercial disinfection across Central Ohio.')">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -190,7 +190,7 @@
 <body>
 <header class="site-header">
     <div class="wrap nav">
-        <a class="brand" href="{{ route('home') }}">Steri<span>Path</span></a>
+        <a class="brand" href="{{ route('home') }}">Clear<span>haven</span></a>
         <nav class="nav-links">
             <a href="{{ route('services') }}">Services</a>
             <a href="{{ route('about') }}">About</a>
@@ -208,18 +208,18 @@
 
 <footer class="site-footer">
     <div class="wrap">
-        <div class="brand">Steri<span>Path</span> Biohazard Cleanup</div>
-        <p>Dallas · Fort Worth · Arlington · Plano — DFW trauma & biohazard remediation.</p>
-        <p style="margin-top:1rem;font-size:.9rem;">(214) 555-0188 · hello@steripathbio.com · <a href="/admin" style="color:var(--signal)">Admin ERP</a></p>
+        <div class="brand">Clear<span>haven</span> Biohazard Cleanup</div>
+        <p>Columbus · Dublin · Westerville · Gahanna — Central Ohio trauma & biohazard remediation.</p>
+        <p style="margin-top:1rem;font-size:.9rem;">(614) 555-0188 · hello@clearhavenbio.com · <a href="/admin" style="color:var(--signal)">Admin ERP</a></p>
     </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/12145550188" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+<a class="wa-float" href="https://wa.me/16145550188" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
 
 <div class="chat-widget" id="ch-chat">
     <div class="chat-panel" id="chat-panel">
         <div class="chat-log" id="chat-log">
-            <div class="bubble bot">Hi — ask SteriPath about trauma cleanup, unattended death, crime-scene biohazard, vehicle disinfection, or 24/7 DFW dispatch.</div>
+            <div class="bubble bot">Hi — ask Clearhaven about trauma cleanup, unattended death, crime-scene biohazard, vehicle disinfection, or 24/7 Central Ohio dispatch.</div>
         </div>
         <form class="chat-form" id="chat-form">
             <input type="text" id="chat-input" placeholder="Ask about biohazard cleanup…" required maxlength="2000">
@@ -264,7 +264,7 @@
             const data = await res.json();
             add(data.reply || 'Something went wrong.', 'bot');
         } catch (err) {
-            add('Network error — please try again or call (214) 555-0188.', 'bot');
+            add('Network error — please try again or call (614) 555-0188.', 'bot');
         }
     });
 })();

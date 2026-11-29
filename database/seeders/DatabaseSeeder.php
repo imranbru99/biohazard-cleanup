@@ -31,37 +31,37 @@ class DatabaseSeeder extends Seeder
                 'name' => 'Admin',
                 'password' => Hash::make('password'),
                 'role' => 'admin',
-                'phone' => '(214) 555-0100',
+                'phone' => '(614) 555-0100',
             ]
         );
         $admin->syncRoles(['admin']);
 
         User::query()->updateOrCreate(
-            ['email' => 'manager@steripathbio.com'],
+            ['email' => 'manager@clearhavenbio.com'],
             [
                 'name' => 'Maya Ortiz',
                 'password' => Hash::make('password'),
                 'role' => 'manager',
-                'phone' => '(214) 555-0101',
+                'phone' => '(614) 555-0101',
             ]
         )->syncRoles(['manager']);
 
         User::query()->updateOrCreate(
-            ['email' => 'tech@steripathbio.com'],
+            ['email' => 'tech@clearhavenbio.com'],
             [
                 'name' => 'Jordan Blake',
                 'password' => Hash::make('password'),
                 'role' => 'staff',
-                'phone' => '(214) 555-0102',
+                'phone' => '(614) 555-0102',
             ]
         )->syncRoles(['staff']);
 
         $settings = [
-            'company_name' => 'SteriPath Biohazard Cleanup',
-            'company_phone' => '(214) 555-0188',
-            'company_email' => 'hello@steripathbio.com',
-            'whatsapp' => '12145550188',
-            'service_area' => 'Dallas, Fort Worth, Plano, Arlington & Frisco',
+            'company_name' => 'Clearhaven Bio Response',
+            'company_phone' => '(614) 555-0188',
+            'company_email' => 'hello@clearhavenbio.com',
+            'whatsapp' => '16145550188',
+            'service_area' => 'Columbus, Dublin, Westerville, Gahanna & Central Ohio',
             'tax_rate' => '8.25',
         ];
         foreach ($settings as $key => $value) {
@@ -83,11 +83,11 @@ class DatabaseSeeder extends Seeder
         }
 
         $customers = collect([
-            ['name' => 'Elena Brooks', 'email' => 'elena@example.com', 'phone' => '(214) 555-3301', 'company' => null, 'city' => 'Dallas', 'state' => 'TX', 'zip' => '75201', 'address' => '1900 Pacific Ave'],
-            ['name' => 'Marcus Hale', 'email' => 'marcus@trinityapts.com', 'phone' => '(214) 555-3310', 'company' => 'Trinity Apartments', 'city' => 'Dallas', 'state' => 'TX', 'zip' => '75204', 'address' => '2800 McKinney Ave'],
-            ['name' => 'Priya Shah', 'email' => 'facilities@planoclinic.org', 'phone' => '(972) 555-3399', 'company' => 'Plano Family Clinic', 'city' => 'Plano', 'state' => 'TX', 'zip' => '75024', 'address' => '5800 Legacy Dr'],
-            ['name' => 'Noah Reed', 'email' => 'noah.reed@example.com', 'phone' => '(817) 555-3188', 'company' => null, 'city' => 'Fort Worth', 'state' => 'TX', 'zip' => '76102', 'address' => '500 Main St'],
-            ['name' => 'Tina Alvarez', 'email' => 'claims@lonestarins.com', 'phone' => '(214) 555-3177', 'company' => 'Lone Star Insurance', 'city' => 'Frisco', 'state' => 'TX', 'zip' => '75034', 'address' => '8800 Gaylord Pkwy'],
+            ['name' => 'Elena Brooks', 'email' => 'elena@example.com', 'phone' => '(614) 555-3301', 'company' => null, 'city' => 'Columbus', 'state' => 'OH', 'zip' => '43215', 'address' => '180 E Broad St'],
+            ['name' => 'Marcus Hale', 'email' => 'marcus@trinityapts.com', 'phone' => '(614) 555-3310', 'company' => 'Trinity Apartments', 'city' => 'Columbus', 'state' => 'OH', 'zip' => '43201', 'address' => '1200 N High St'],
+            ['name' => 'Priya Shah', 'email' => 'facilities@heartlandclinic.org', 'phone' => '(614) 555-3399', 'company' => 'Heartland Family Clinic', 'city' => 'Westerville', 'state' => 'OH', 'zip' => '43081', 'address' => '580 County Line Rd'],
+            ['name' => 'Noah Reed', 'email' => 'noah.reed@example.com', 'phone' => '(614) 555-3188', 'company' => null, 'city' => 'Dublin', 'state' => 'OH', 'zip' => '43016', 'address' => '5000 Post Rd'],
+            ['name' => 'Tina Alvarez', 'email' => 'claims@buckeyeins.com', 'phone' => '(614) 555-3177', 'company' => 'Buckeye Mutual Insurance', 'city' => 'Gahanna', 'state' => 'OH', 'zip' => '43230', 'address' => '300 Agler Rd'],
         ])->map(fn ($c) => Customer::query()->updateOrCreate(['email' => $c['email']], $c));
 
         $projects = [
@@ -113,7 +113,7 @@ class DatabaseSeeder extends Seeder
                     'final_amount' => $p['final_amount'] ?? null,
                     'start_date' => now()->subDays(10 - $i)->toDateString(),
                     'site_address' => trim(($customer->address ?? '').', '.$customer->city.', '.$customer->state),
-                    'notes' => 'Seeded demo job for SteriPath ERP.',
+                    'notes' => 'Seeded demo job for Clearhaven ERP.',
                 ]
             );
         }
@@ -179,19 +179,19 @@ class DatabaseSeeder extends Seeder
                 'title' => 'What Happens During a Trauma Scene Cleanup',
                 'excerpt' => 'Containment, removal, disinfection, and documentation — without the mystery.',
                 'cover' => 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1400&q=80',
-                'body' => "Trauma cleanup is not ordinary janitorial work. SteriPath isolates the hot zone, stages PPE, removes contaminated materials, and applies EPA-registered disinfectants with proper dwell times.\n\nFamilies should never attempt DIY cleanup of blood or decomposition. Call professionals so regulated waste is manifested and the space can be released safely.",
+                'body' => "Trauma cleanup is not ordinary janitorial work. Clearhaven isolates the hot zone, stages PPE, removes contaminated materials, and applies EPA-registered disinfectants with proper dwell times.\n\nFamilies should never attempt DIY cleanup of blood or decomposition. Call professionals so regulated waste is manifested and the space can be released safely.",
             ],
             [
                 'title' => 'Does Homeowners Insurance Cover Biohazard Cleanup?',
                 'excerpt' => 'Often yes for sudden trauma events — documentation is everything.',
                 'cover' => 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80',
-                'body' => "Many homeowners and landlord policies cover trauma and biohazard remediation as a sudden covered loss. SteriPath prepares photo logs, material inventories, and invoices insurers recognize.\n\nAlways call your adjuster early — and do not discard contaminated items before the scope is documented.",
+                'body' => "Many homeowners and landlord policies cover trauma and biohazard remediation as a sudden covered loss. Clearhaven prepares photo logs, material inventories, and invoices insurers recognize.\n\nAlways call your adjuster early — and do not discard contaminated items before the scope is documented.",
             ],
             [
                 'title' => 'Why Odor Remains After a DIY Wipe-Down',
                 'excerpt' => 'Masking sprays fail when organic residue sits in porous materials.',
                 'cover' => 'https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=1400&q=80',
-                'body' => "If odor returns after cleaning, residual organic material is usually still in carpet pad, subfloor, drywall cavities, or HVAC pathways. SteriPath removes the source first, then uses enzymatic and oxidizing treatments.\n\nPerfume and ozone alone are not a biohazard protocol.",
+                'body' => "If odor returns after cleaning, residual organic material is usually still in carpet pad, subfloor, drywall cavities, or HVAC pathways. Clearhaven removes the source first, then uses enzymatic and oxidizing treatments.\n\nPerfume and ozone alone are not a biohazard protocol.",
             ],
         ];
         foreach ($posts as $post) {
@@ -210,9 +210,9 @@ class DatabaseSeeder extends Seeder
 
         $articles = [
             ['category' => 'issues', 'title' => 'Persistent odor after surface cleaning', 'body' => "1. Identify porous materials still holding organic residue.\n2. Probe carpet pad, baseboards, and HVAC returns.\n3. Remove non-restorable materials into regulated waste bags.\n4. Disinfect structural surfaces and apply enzymatic odor control."],
-            ['category' => 'issues', 'title' => 'Blood staining on unfinished wood', 'body' => "Unfinished wood can wick fluids deep into grain. Sanding alone is not remediation. SteriPath isolates, treats with appropriate chemistry, and may remove boards that fail verification."],
+            ['category' => 'issues', 'title' => 'Blood staining on unfinished wood', 'body' => "Unfinished wood can wick fluids deep into grain. Sanding alone is not remediation. Clearhaven isolates, treats with appropriate chemistry, and may remove boards that fail verification."],
             ['category' => 'guides', 'title' => 'Trauma job timeline', 'body' => "Hour 0: Dispatch intake and discreet arrival.\nHour 1: Containment and PPE staging.\nHours 2–8: Removal, disinfection, waste packaging.\nCloseout: Photos, ATP if required, invoice packet for insurer."],
-            ['category' => 'guides', 'title' => 'How property managers should prepare', 'body' => "Secure the unit, keep tenants out, notify insurer if applicable, and avoid DIY cleaning. Provide access keys and emergency contacts. SteriPath handles PPE, chemistry, and waste manifests."],
+            ['category' => 'guides', 'title' => 'How property managers should prepare', 'body' => "Secure the unit, keep tenants out, notify insurer if applicable, and avoid DIY cleaning. Provide access keys and emergency contacts. Clearhaven handles PPE, chemistry, and waste manifests."],
             ['category' => 'admin', 'title' => 'Admin ERP quick start', 'body' => "Login at /admin with admin@example.com / password.\n1. Add customers in CRM.\n2. Create a Job/Project with sq ft and quote.\n3. Schedule appointments for assess/remediate.\n4. Convert completed jobs to invoices and record payments.\n5. Use AI Studio for blog drafts and troubleshooting suggestions.\n6. Update company Settings for phone, WhatsApp, and tax rate."],
             ['category' => 'admin', 'title' => 'Roles: Admin, Manager, Staff', 'body' => "Admin: full ERP + settings + users.\nManager: jobs, inventory, invoices, scheduling.\nStaff: field-facing records and appointment updates.\nAssign roles on the Users resource."],
             ['category' => 'troubleshoot', 'title' => 'Job running over PPE kit estimate', 'body' => "Check actual room count vs quote. Confirm extra coveralls for multi-tech shifts. Log additional kits on the job notes, create a change-order invoice line, and update inventory stock quantities."],
@@ -229,5 +229,7 @@ class DatabaseSeeder extends Seeder
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }

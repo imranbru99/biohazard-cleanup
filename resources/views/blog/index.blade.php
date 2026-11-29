@@ -1,13 +1,13 @@
 @extends('layouts.app')
 
 @section('title', 'Blog')
-@section('meta_description', 'Field notes on biohazard remediation, disinfection protocols, and family-safe cleanup for Dallas–Fort Worth.')
+@section('meta_description', 'Field notes on biohazard remediation, disinfection protocols, and family-safe cleanup for Central Ohio.')
 
 @section('content')
 <section class="section">
     <div class="wrap">
         <h2>Field journal</h2>
-        <p class="lede">Practical notes on trauma cleanup, pathogen control, and property recovery for Dallas–Fort Worth families and managers.</p>
+        <p class="lede">Practical notes on trauma cleanup, pathogen control, and property recovery for Central Ohio families and managers.</p>
         <div class="grid-3">
             @forelse($posts as $post)
                 <a class="panel" href="{{ route('blog.show', $post->slug) }}">

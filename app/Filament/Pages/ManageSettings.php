@@ -29,11 +29,11 @@ class ManageSettings extends Page implements HasForms
     public function mount(): void
     {
         $this->form->fill([
-            'company_name' => Setting::getValue('company_name', 'SteriPath Biohazard Cleanup'),
-            'company_phone' => Setting::getValue('company_phone', '(214) 555-0188'),
-            'company_email' => Setting::getValue('company_email', 'hello@steripathbio.com'),
-            'whatsapp' => Setting::getValue('whatsapp', '12145550188'),
-            'service_area' => Setting::getValue('service_area', 'Dallas, Fort Worth, Arlington, Plano & DFW Metroplex'),
+            'company_name' => Setting::getValue('company_name', 'Clearhaven Bio Response'),
+            'company_phone' => Setting::getValue('company_phone', '(614) 555-0188'),
+            'company_email' => Setting::getValue('company_email', 'hello@clearhavenbio.com'),
+            'whatsapp' => Setting::getValue('whatsapp', '16145550188'),
+            'service_area' => Setting::getValue('service_area', 'Columbus, Dublin, Westerville, Gahanna & Central Ohio'),
             'tax_rate' => Setting::getValue('tax_rate', '8.25'),
         ]);
     }

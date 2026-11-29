@@ -1,13 +1,13 @@
 @extends('layouts.app')
 
-@section('title', 'SteriPath Biohazard Cleanup')
-@section('meta_description', 'Discreet trauma scene, bloodborne pathogen, and infectious disease cleanup across Dallas–Fort Worth by SteriPath Biohazard Cleanup.')
+@section('title', 'Clearhaven Bio Response')
+@section('meta_description', 'Discreet trauma scene, bloodborne pathogen, and infectious disease cleanup across Central Ohio by Clearhaven Bio Response.')
 
 @section('content')
 <section class="hero">
     <div class="wrap hero-inner">
-        <h1>SteriPath<br>Biohazard Cleanup</h1>
-        <p>24/7 trauma, bloodborne pathogen, and infectious disease remediation — unmarked vehicles, hospital-grade disinfection, compassionate crews across DFW.</p>
+        <h1>Clearhaven<br>Biohazard Cleanup</h1>
+        <p>24/7 trauma, bloodborne pathogen, and infectious disease remediation — unmarked vehicles, hospital-grade disinfection, compassionate crews across Central Ohio.</p>
         <div class="hero-ctas">
             <a class="btn btn-primary" href="{{ route('contact') }}">Request emergency dispatch</a>
             <a class="btn btn-ghost" href="{{ route('services') }}">View remediation services</a>
@@ -39,8 +39,8 @@
 
 <section class="section" style="padding-top:0">
     <div class="wrap">
-        <h2>Why SteriPath</h2>
-        <p class="lede">DFW crews that treat PPE, dwell times, and waste manifests as non-negotiable — because shortcuts leave people at risk.</p>
+        <h2>Why Clearhaven</h2>
+        <p class="lede">Central Ohio crews that treat PPE, dwell times, and waste manifests as non-negotiable — because shortcuts leave people at risk.</p>
         <div class="grid-3">
             <div class="panel"><h3>Protocol-first</h3><p>Containment, hospital-grade chemistry, and ATP checks before we declare a space safe.</p></div>
             <div class="panel"><h3>Discreet response</h3><p>Unmarked vehicles and respectful communication for families, HOAs, and property teams.</p></div>
@@ -52,7 +52,7 @@
 <section class="section" style="padding-top:0">
     <div class="wrap">
         <h2>Ops dashboard preview</h2>
-        <p class="lede">A glimpse of the SteriPath ERP used to dispatch crews, track PPE kits, and close invoices.</p>
+        <p class="lede">A glimpse of the Clearhaven ERP used to dispatch crews, track PPE kits, and close invoices.</p>
         <div class="dash-preview">
             <div>
                 <div class="grid-3" style="grid-template-columns:repeat(3,1fr)">
@@ -83,7 +83,7 @@
 <section class="section" style="padding-top:0">
     <div class="wrap">
         <h2>From the field</h2>
-        <p class="lede">Guides for families, property managers, and insurers across DFW.</p>
+        <p class="lede">Guides for families, property managers, and insurers across Central Ohio.</p>
         <div class="grid-3">
             @forelse($posts as $post)
                 <a class="panel" href="{{ route('blog.show', $post->slug) }}">
